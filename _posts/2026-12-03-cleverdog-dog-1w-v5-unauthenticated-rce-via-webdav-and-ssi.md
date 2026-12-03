@@ -1,6 +1,6 @@
 ---
 title: "Cleverdog DOG-1W-V5: Unauthenticated RCE via WebDAV and Server-Side Includes"
-categories: IoT,Hardware
+categories: IoT
 classes: wide
 ---
 

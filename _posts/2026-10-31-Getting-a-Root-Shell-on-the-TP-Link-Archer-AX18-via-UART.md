@@ -1,6 +1,6 @@
 ---
 title: "Getting a Root Shell on the TP-Link Archer AX18 via UART"
-categories: IoT,Hardware
+categories: IoT
 classes: wide
 ---
 
